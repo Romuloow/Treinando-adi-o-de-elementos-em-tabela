@@ -1,0 +1,45 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+.body {
+    background-color: gray;
+    border-radius: 10px;
+    padding: 2rem;
+    justify-self: center;
+    text-align: center;
+}
+
+h1, label {
+    padding: 1rem
+}
+
+h1 {
+    margin-bottom: 1rem;
+}
+
+
+input {
+    padding: 2px;
+    border: solid black 2px
+}
+
+.resultado {
+    background-color: rgb(161, 161, 161);
+    padding: 0.8rem;
+    margin-top: 1rem;
+    border-radius: 10px;
+    justify-self: center;
+}
+
+.add {
+    margin-top: 2.5rem;
+    padding: 1rem;
+    font-size: 1rem;
+}
+
+.add:hover {
+    cursor: pointer;
+    opacity: 0.8;
+}
