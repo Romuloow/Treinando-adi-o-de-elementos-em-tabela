@@ -33,13 +33,13 @@ input {
     justify-self: center;
 }
 
-.add {
+.adicionar {
     margin-top: 2.5rem;
     padding: 1rem;
     font-size: 1rem;
 }
 
-.add:hover {
+.adicionar:hover {
     cursor: pointer;
     opacity: 0.8;
 }
