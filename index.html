@@ -7,20 +7,20 @@
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
-    <script src="script.js"></script>
     <div class="body">
       <h1>Criação e adição de Tabela</h1>
       <label for="nome">Nome:</label>
       <input type="text" class="nome" />
       <label for="idade">Idade:</label>
-      <input type="number" />
+      <input type="number" min="0" max="120" class="idade"/>
       <label for="estado">Estado:</label>
-      <input type="text" />
-
+      <input type="text" class="estado"/>
+      
       <p><input type="button" value="Adicionar" class="adicionar" /></p>
     </div>
+    <div class="erros"></div>
     <div class="resultado">
-      <h2>TABELA:</h2>
     </div>
+    <script src="script.js"></script>
   </body>
 </html>
